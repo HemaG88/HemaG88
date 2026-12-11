@@ -73,8 +73,8 @@ Hey, I'm **Hema** 👋
 
 📧 Email: [hemasuki7259@gmail.com](mailto:hemasuki7259@gmail.com)
 
-⚡ Netlify: https://hema-portfoli.netlify.app/
-
+⚡ Netlify: 
+](https://a-hemavathi.netlify.app/)
 ---
 
 <div align="center">
